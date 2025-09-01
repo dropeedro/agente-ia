@@ -1,0 +1,18 @@
+# Node / Next
+node_modules/
+.next/
+out/
+dist/
+.vercel/
+
+# Entornos / claves locales
+.env*
+!.env.example
+
+# SO / editor
+.DS_Store
+*.log
+
+# Imágenes enormes (evita subir >100MB)
+public/*.psd
+public/*.tif

@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fondo transparente; la capa blanca translúcida va en el layout */
+html, body { height: 100%; background: transparent; }
+* { scroll-behavior: smooth; }
